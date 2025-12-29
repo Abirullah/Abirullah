@@ -1,5 +1,12 @@
 # 💫 About Me:
-I'm currently student of bs computer science in IMScience.<br>Currently I'm looking for a MERN stack developer job.<br>I'm looking to develop comminution skill learn new technologies and also improve my development skill.<br>I'm currently learn react frame work like native angular etc.<br>Ask me about MERN technology.<br>My fan is taking coffee with code
+I'm a BS Computer Science student at IMSciences with a strong passion for full-stack web development. I enjoy building real-world applications using the MERN stack, with a growing focus on React and modern frontend practices.
+
+I’ve worked on projects involving API integration, component-based UI design, state management, and Git/GitHub workflows. I’m constantly learning new technologies and improving my problem-solving, communication, and development skills.
+
+Currently, I’m seeking opportunities as a MERN Stack / Frontend Developer, where I can contribute, learn from experienced developers, and grow professionally.
+
+💬 Ask me about: React, JavaScript, MERN Stack, APIs, Git & GitHub
+☕ Fun fact: My fan runs on coffee + code
 
 
 ## 🌐 Socials:

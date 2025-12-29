@@ -6,6 +6,8 @@ I’ve worked on projects involving API integration, component-based UI design, 
 Currently, I’m seeking opportunities as a MERN Stack / Frontend Developer, where I can contribute, learn from experienced developers, and grow professionally.
 
 💬 Ask me about: React, JavaScript, MERN Stack, APIs, Git & GitHub
+
+
 ☕ Fun fact: My fan runs on coffee + code
 
 
